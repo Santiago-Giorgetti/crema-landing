@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --crema-teal: #1a3d38;
+  --crema-teal-light: #24524c;
+  --crema-pink: #e91e8c;
+  --crema-pink-neon: #ff007f;
+  --crema-cream: #f5f0e8;
+  --crema-gold: #c9a227;
+  --crema-white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-crema-teal text-crema-white antialiased;
+  background-image: 
+    radial-gradient(ellipse at 20% 20%, rgba(36, 82, 76, 0.4) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(233, 30, 140, 0.08) 0%, transparent 50%);
+}
+
+/* Efecto neón para el logo */
+.text-crema-neon {
+  text-shadow: 
+    0 0 10px var(--crema-pink),
+    0 0 20px var(--crema-pink),
+    0 0 40px rgba(233, 30, 140, 0.6);
+}
+
+/* Borde dorado sutil */
+.border-gold-glow {
+  box-shadow: 0 0 0 1px rgba(201, 162, 39, 0.3);
+}
